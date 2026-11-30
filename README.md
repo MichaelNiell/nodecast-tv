@@ -394,3 +394,31 @@ Issues and PRs are welcome. Search existing issues before opening a new one.
 ![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 [MIT](https://opensource.org/licenses/MIT)
 See [LICENSE](LICENSE) for details.
+
+
+## Git Hooks
+
+nodecast-tv uses [pre-commit](https://pre-commit.com/) to run checks before every commit.
+
+### Install
+```bash
+# Install pre-commit (one-time)
+pip install pre-commit
+
+# Install hooks into your repo
+pre-commit install
+pre-commit install --hook-type commit-msg
+```
+
+### What the hooks run
+| Hook | Stage | What it does |
+|------|-------|-------------|
+| Spotless | pre-commit | Auto-format Java/Kotlin |
+| Checkstyle | pre-commit | Enforce style rules |
+| ktlint | pre-commit | Kotlin style check |
+| Conventional Commit | commit-msg | Validate commit format |
+
+### Skip a hook (emergency only)
+```bash
+git commit --no-verify -m 'fix: hotfix production'
+```

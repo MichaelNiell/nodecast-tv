@@ -386,3 +386,11 @@ Under the condition that:
 -   You license any derivative works under the same GPL-3.0 license
 
 See the [LICENSE](LICENSE) file for details.
+
+
+## 🤝 Contributing
+Issues and PRs are welcome. Search existing issues before opening a new one.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
+See [LICENSE](LICENSE) for details.
